@@ -2,7 +2,7 @@
 
 **Live site:** https://bitcoin-ai-monitoring-dashboard.pages.dev (best viewed in Chrome)
 
-A dashboard that monitors the Bitcoin market by comparing recent trading to similar moments in Bitcoin's history. The dashboard does not predict where the market is going. It shows what tended to follow past windows that looked like the current one, and presents the spread of those outcomes as a range.
+A dashboard that monitors the Bitcoin market by comparing recent trading to similar moments in Bitcoin's history. The dashboard does not predict where the market is going. It shows what tended to follow past windows that looked like the current one, and presents the spread of those outcomes as a range. A walk-forward backtest (below) finds that those matches carry no measurable information about what comes next, which is why the spread, not a point estimate, is the output.
 
 By Aiyman Akbar. DACSS 604 final project, Spring 2026.
 
@@ -37,6 +37,31 @@ The steps are as follows.
 The pattern overlay chart visualizes step 5 directly. The orange line is the current window. Each gray line is one of the ten past matches, with its starting point shifted to 0 percent so the shapes can be compared without the dollar prices getting in the way. The historical similarity table lists the same ten matches with their start dates, their similarity scores, and their forward returns.
 
 Important caveats. Past similarity does not imply future repetition. The 10th to 90th percentile band is a description of what happened after similar-looking windows in the past, not a confidence interval over the future. Bitcoin's market structure changes over time, so old matches from very different market conditions may not carry the same weight as recent ones. The dashboard is built for interpretation and context, not for trading decisions.
+
+## Does it have a track record?
+
+No. A walk-forward backtest shows that the ten matches describe the past but do not help with what comes next. That is the reason the dashboard is framed as context rather than a forecast.
+
+How the test works. For every day from May 18, 2020 to October 2026 for the hourly windows, and from November 6, 2016 for the one-week window, `ml/backtest.py` rebuilds the top ten matches using only data available on that day, records the median and the 10th to 90th percentile band of their forward returns, and compares them with the return that actually followed. The same summary is computed for ten randomly chosen past windows, repeated 200 times per day, as a baseline. Evaluation begins once two years of candidate history exist. Confidence intervals use a block bootstrap because consecutive days overlap at longer horizons.
+
+Results for the default view (24-hour window, 72-hour horizon, 2,338 days):
+
+| Metric | Pattern matches | Ten random windows | Reference |
+| --- | --- | --- | --- |
+| Band contained the realized return | 67.1% (95% CI 65.0 to 69.0) | 72.1% | 80% if the band were a calibrated interval |
+| Median had the right sign | 50.9% (95% CI 48.9 to 52.9) | 50.2% | Always guessing "up" scores 52.7% |
+| Rank correlation, median vs. realized | 0.04 | | |
+| Mean absolute error of the median | 4.1 points | | Guessing 0% gives 3.7 points |
+
+The other fifteen window and horizon combinations tell the same story. Directional hit rates sit between 50% and 54%, rank correlations between -0.01 and 0.08, and band coverage is at or below the random baseline in fifteen of sixteen cases. Hit rates by calendar year swing from 43% to 59% with no stable direction.
+
+The full summaries are in `data/BTC-USD/backtest_<window>.json`, with one row per evaluation date in `backtest_rows_<window>.parquet`. To rerun:
+
+```
+python ml/backtest.py --window all
+```
+
+The run takes about a minute. It is not part of the scheduled refresh.
 
 ## Data source
 

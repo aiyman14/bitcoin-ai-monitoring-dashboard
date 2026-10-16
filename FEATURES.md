@@ -57,6 +57,7 @@ A scheduled job that pulls fresh market data, recomputes the features, runs the 
 - `ml/signal.py`: optional probability-of-up score from a trained SVM model if one exists at `ml/models/<asset>/svm.joblib`. Falls back to a stub when the model is not present.
 - `ml/assets.py`: shared asset config loader (also used by the frontend via `lib/assets.json`).
 - `ml/backfill_hourly.py`: one-off script for backfilling the hourly parquet from older snapshots.
+- `ml/backtest.py`: walk-forward check of the matcher. For each past date it rebuilds the top ten matches from history available at that date only, records the realized forward return, and compares band coverage and directional hit rate against ten random past windows. Run by hand, not by the cron.
 - `ml/requirements.txt`: pinned Python dependencies for the pipeline (pandas, numpy, scikit-learn, pyarrow, requests, joblib).
 - `.github/workflows/refresh-hourly.yml`: GitHub Actions workflow that runs the pipeline twice a day (00:00 and 12:00 UTC), verifies the artifacts actually advanced, and commits the refreshed `data/` files back to the repo.
 
@@ -83,8 +84,9 @@ The committed output of the refresh pipeline. The frontend reads these directly.
 - `data/BTC-USD/daily.parquet`: daily OHLCV since September 17, 2014.
 - `data/BTC-USD/pattern_top_k_12h.json`, `pattern_top_k_24h.json`, `pattern_top_k_72h.json`, `pattern_top_k_168h.json`: pattern recognition output for each lookback window.
 - `data/BTC-USD/signal.json`: latest probability-of-up score from the SVM model (or a stub).
+- `data/BTC-USD/backtest_12h.json`, `backtest_24h.json`, `backtest_72h.json`, `backtest_168h.json`: summary metrics from the walk-forward backtest for each lookback window, with the matching `backtest_rows_<label>.parquet` holding one row per evaluation date.
 - `data/BTC-USD/tableau_long.csv`, `tableau_recent.csv`: flat CSVs powering the Tableau Public workbooks (not consumed by the frontend at runtime).
 
 ## Tests
 
-- `ml/tests/`: Python tests for the pipeline. Verify feature values, pattern matching numerics against synthetic fixtures, and merge behavior.
+- `ml/tests/`: Python tests for the pipeline. Verify feature values, pattern matching numerics against synthetic fixtures, merge behavior, and the backtest (parity with the live matcher on truncated history, no lookahead, a repeating series is detected, a random walk shows no edge).

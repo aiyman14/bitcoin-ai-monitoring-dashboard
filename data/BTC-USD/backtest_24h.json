@@ -1,0 +1,326 @@
+{
+  "asset": "BTC-USD",
+  "baseline_draws": 200,
+  "eval_end": "2026-10-11T20:00:00Z",
+  "eval_start": "2020-05-18T00:00:00Z",
+  "generated_at": "2026-10-16T02:04:55.680461Z",
+  "history_end": "2026-10-15T16:00:00Z",
+  "history_start": "2018-05-18T04:00:00Z",
+  "horizons": {
+    "12h": {
+      "always_up_hit_rate": 0.5076988879384089,
+      "baseline_coverage_mean": 0.7317215568862275,
+      "baseline_coverage_p5": 0.7219846022241232,
+      "baseline_coverage_p95": 0.742087254063302,
+      "baseline_hit_rate_mean": 0.5003378956372968,
+      "baseline_hit_rate_p5": 0.48244225834046195,
+      "baseline_hit_rate_p95": 0.5154191616766467,
+      "by_year": {
+        "2020": {
+          "baseline_coverage": 0.7056798245614035,
+          "baseline_hit_rate": 0.4975657894736842,
+          "coverage": 0.6885964912280702,
+          "hit_rate": 0.5570175438596491,
+          "n_dates": 228
+        },
+        "2021": {
+          "baseline_coverage": 0.5498904109589041,
+          "baseline_hit_rate": 0.49984931506849317,
+          "coverage": 0.5232876712328767,
+          "hit_rate": 0.5397260273972603,
+          "n_dates": 365
+        },
+        "2022": {
+          "baseline_coverage": 0.7368767123287672,
+          "baseline_hit_rate": 0.49894520547945204,
+          "coverage": 0.6986301369863014,
+          "hit_rate": 0.5123287671232877,
+          "n_dates": 365
+        },
+        "2023": {
+          "baseline_coverage": 0.8446438356164384,
+          "baseline_hit_rate": 0.49453424657534245,
+          "coverage": 0.7917808219178082,
+          "hit_rate": 0.5178082191780822,
+          "n_dates": 365
+        },
+        "2024": {
+          "baseline_coverage": 0.7459289617486339,
+          "baseline_hit_rate": 0.5022950819672131,
+          "coverage": 0.6857923497267759,
+          "hit_rate": 0.546448087431694,
+          "n_dates": 366
+        },
+        "2025": {
+          "baseline_coverage": 0.7635068493150685,
+          "baseline_hit_rate": 0.5061506849315068,
+          "coverage": 0.6876712328767123,
+          "hit_rate": 0.4931506849315068,
+          "n_dates": 365
+        },
+        "2026": {
+          "baseline_coverage": 0.7754049295774648,
+          "baseline_hit_rate": 0.5024471830985916,
+          "coverage": 0.7077464788732394,
+          "hit_rate": 0.5,
+          "n_dates": 284
+        }
+      },
+      "coverage": 0.6822070145423439,
+      "coverage_ci95": [
+        0.6612489307100086,
+        0.7010265183917879
+      ],
+      "hit_rate": 0.5226689478186484,
+      "hit_rate_ci95": [
+        0.5025662959794697,
+        0.5436270316509837
+      ],
+      "mae_match_median": 0.013864841922186625,
+      "mae_zero": 0.012766512905690502,
+      "median_band_width": 0.03413268262839919,
+      "n_dates": 2338,
+      "n_effective": 2338.0,
+      "spearman": 0.07937167667660594
+    },
+    "1h": {
+      "always_up_hit_rate": 0.49529512403763903,
+      "baseline_coverage_mean": 0.7047904191616766,
+      "baseline_coverage_p5": 0.6924721984602225,
+      "baseline_coverage_p95": 0.7173011120615911,
+      "baseline_hit_rate_mean": 0.4993028229255774,
+      "baseline_hit_rate_p5": 0.4819931565440548,
+      "baseline_hit_rate_p95": 0.5167236954662104,
+      "by_year": {
+        "2020": {
+          "baseline_coverage": 0.7319078947368421,
+          "baseline_hit_rate": 0.4998245614035088,
+          "coverage": 0.7236842105263158,
+          "hit_rate": 0.5087719298245614,
+          "n_dates": 228
+        },
+        "2021": {
+          "baseline_coverage": 0.5504794520547945,
+          "baseline_hit_rate": 0.4991917808219178,
+          "coverage": 0.5260273972602739,
+          "hit_rate": 0.5123287671232877,
+          "n_dates": 365
+        },
+        "2022": {
+          "baseline_coverage": 0.6762876712328767,
+          "baseline_hit_rate": 0.4970684931506849,
+          "coverage": 0.6767123287671233,
+          "hit_rate": 0.5671232876712329,
+          "n_dates": 365
+        },
+        "2023": {
+          "baseline_coverage": 0.7877534246575343,
+          "baseline_hit_rate": 0.5011643835616438,
+          "coverage": 0.7671232876712328,
+          "hit_rate": 0.5150684931506849,
+          "n_dates": 365
+        },
+        "2024": {
+          "baseline_coverage": 0.6911748633879782,
+          "baseline_hit_rate": 0.49773224043715847,
+          "coverage": 0.6229508196721312,
+          "hit_rate": 0.4726775956284153,
+          "n_dates": 366
+        },
+        "2025": {
+          "baseline_coverage": 0.7455068493150685,
+          "baseline_hit_rate": 0.5028630136986302,
+          "coverage": 0.7315068493150685,
+          "hit_rate": 0.5150684931506849,
+          "n_dates": 365
+        },
+        "2026": {
+          "baseline_coverage": 0.7765669014084507,
+          "baseline_hit_rate": 0.4969542253521127,
+          "coverage": 0.704225352112676,
+          "hit_rate": 0.4647887323943662,
+          "n_dates": 284
+        }
+      },
+      "coverage": 0.6753635585970915,
+      "coverage_ci95": [
+        0.6569610778443113,
+        0.6941830624465355
+      ],
+      "hit_rate": 0.5094097519247219,
+      "hit_rate_ci95": [
+        0.48845166809238666,
+        0.5295230966638151
+      ],
+      "mae_match_median": 0.004113540654758115,
+      "mae_zero": 0.0038922801333783545,
+      "median_band_width": 0.009682381486149154,
+      "n_dates": 2338,
+      "n_effective": 2338.0,
+      "spearman": 0.010898358328310587
+    },
+    "24h": {
+      "always_up_hit_rate": 0.5136869118905047,
+      "baseline_coverage_mean": 0.7087318220701454,
+      "baseline_coverage_p5": 0.6976047904191617,
+      "baseline_coverage_p95": 0.7185842600513259,
+      "baseline_hit_rate_mean": 0.5007570573139435,
+      "baseline_hit_rate_p5": 0.48374679213002564,
+      "baseline_hit_rate_p95": 0.5162745936698032,
+      "by_year": {
+        "2020": {
+          "baseline_coverage": 0.7084649122807017,
+          "baseline_hit_rate": 0.5110087719298245,
+          "coverage": 0.7192982456140351,
+          "hit_rate": 0.5614035087719298,
+          "n_dates": 228
+        },
+        "2021": {
+          "baseline_coverage": 0.5695479452054795,
+          "baseline_hit_rate": 0.5005616438356164,
+          "coverage": 0.547945205479452,
+          "hit_rate": 0.5205479452054794,
+          "n_dates": 365
+        },
+        "2022": {
+          "baseline_coverage": 0.7145342465753425,
+          "baseline_hit_rate": 0.49568493150684934,
+          "coverage": 0.6438356164383562,
+          "hit_rate": 0.5095890410958904,
+          "n_dates": 365
+        },
+        "2023": {
+          "baseline_coverage": 0.7868630136986301,
+          "baseline_hit_rate": 0.49883561643835617,
+          "coverage": 0.7616438356164383,
+          "hit_rate": 0.5013698630136987,
+          "n_dates": 365
+        },
+        "2024": {
+          "baseline_coverage": 0.6964207650273224,
+          "baseline_hit_rate": 0.4987568306010929,
+          "coverage": 0.6693989071038251,
+          "hit_rate": 0.5546448087431693,
+          "n_dates": 366
+        },
+        "2025": {
+          "baseline_coverage": 0.744041095890411,
+          "baseline_hit_rate": 0.5011095890410959,
+          "coverage": 0.7342465753424657,
+          "hit_rate": 0.5260273972602739,
+          "n_dates": 365
+        },
+        "2026": {
+          "baseline_coverage": 0.7504401408450704,
+          "baseline_hit_rate": 0.5038908450704226,
+          "coverage": 0.6619718309859155,
+          "hit_rate": 0.5563380281690141,
+          "n_dates": 284
+        }
+      },
+      "coverage": 0.6749358426005133,
+      "coverage_ci95": [
+        0.6561163387510693,
+        0.693327630453379
+      ],
+      "hit_rate": 0.5303678357570573,
+      "hit_rate_ci95": [
+        0.5102651839178786,
+        0.5509088964927288
+      ],
+      "mae_match_median": 0.022892964792845895,
+      "mae_zero": 0.02073360909217742,
+      "median_band_width": 0.05400219650288317,
+      "n_dates": 2338,
+      "n_effective": 2338.0,
+      "spearman": 0.0745832277067117
+    },
+    "72h": {
+      "always_up_hit_rate": 0.5265183917878529,
+      "baseline_coverage_mean": 0.7207656116338751,
+      "baseline_coverage_p5": 0.7082763045337895,
+      "baseline_coverage_p95": 0.7335329341317365,
+      "baseline_hit_rate_mean": 0.5024529512403764,
+      "baseline_hit_rate_p5": 0.4862917023096664,
+      "baseline_hit_rate_p95": 0.5184131736526946,
+      "by_year": {
+        "2020": {
+          "baseline_coverage": 0.7342543859649123,
+          "baseline_hit_rate": 0.520811403508772,
+          "coverage": 0.7149122807017544,
+          "hit_rate": 0.5921052631578947,
+          "n_dates": 228
+        },
+        "2021": {
+          "baseline_coverage": 0.5701780821917808,
+          "baseline_hit_rate": 0.5011506849315068,
+          "coverage": 0.5205479452054794,
+          "hit_rate": 0.5342465753424658,
+          "n_dates": 365
+        },
+        "2022": {
+          "baseline_coverage": 0.7150684931506849,
+          "baseline_hit_rate": 0.4933972602739726,
+          "coverage": 0.6767123287671233,
+          "hit_rate": 0.5178082191780822,
+          "n_dates": 365
+        },
+        "2023": {
+          "baseline_coverage": 0.8006438356164384,
+          "baseline_hit_rate": 0.5048082191780822,
+          "coverage": 0.7287671232876712,
+          "hit_rate": 0.5013698630136987,
+          "n_dates": 365
+        },
+        "2024": {
+          "baseline_coverage": 0.6946584699453552,
+          "baseline_hit_rate": 0.5058196721311475,
+          "coverage": 0.6147540983606558,
+          "hit_rate": 0.4344262295081967,
+          "n_dates": 366
+        },
+        "2025": {
+          "baseline_coverage": 0.7810273972602739,
+          "baseline_hit_rate": 0.5025753424657534,
+          "coverage": 0.7452054794520548,
+          "hit_rate": 0.473972602739726,
+          "n_dates": 365
+        },
+        "2026": {
+          "baseline_coverage": 0.764330985915493,
+          "baseline_hit_rate": 0.49350352112676055,
+          "coverage": 0.721830985915493,
+          "hit_rate": 0.5492957746478874,
+          "n_dates": 284
+        }
+      },
+      "coverage": 0.6706586826347305,
+      "coverage_ci95": [
+        0.6497005988023952,
+        0.6903336184773311
+      ],
+      "hit_rate": 0.5089820359281437,
+      "hit_rate_ci95": [
+        0.4893071000855432,
+        0.5290953806672369
+      ],
+      "mae_match_median": 0.04127859562998101,
+      "mae_zero": 0.03645894095867633,
+      "median_band_width": 0.10186922436157503,
+      "n_dates": 2338,
+      "n_effective": 779.3333333333334,
+      "spearman": 0.03766960281212187
+    }
+  },
+  "k": 10,
+  "matcher_commit": "37b4558",
+  "min_history_days": 730,
+  "n_dates": 2338,
+  "seed": 0,
+  "source": "hourly",
+  "source_interval_hours": 1,
+  "step_hours": 24,
+  "window_hours": 24,
+  "window_rows": 24,
+  "zscore_hours": 720
+}
