@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T04:00:00Z",
+  "as_of": "2026-12-06T19:00:00Z",
   "asset": "BTC-USD",
   "asset_config": {
     "accent_color": "#f7931a",
@@ -16,47 +16,47 @@
       "t": 0
     },
     {
-      "pct_change_from_start": -0.018693011342846733,
+      "pct_change_from_start": 0.01493444714319736,
       "t": 1
     },
     {
-      "pct_change_from_start": -0.03329314081454582,
+      "pct_change_from_start": 0.022517439859748745,
       "t": 2
     },
     {
-      "pct_change_from_start": -0.026609248782684558,
+      "pct_change_from_start": 0.023129947339822987,
       "t": 3
     },
     {
-      "pct_change_from_start": -0.016731796560556234,
+      "pct_change_from_start": 0.05748859196289202,
       "t": 4
     },
     {
-      "pct_change_from_start": -0.034028540065861645,
+      "pct_change_from_start": 0.04754722937597711,
       "t": 5
     },
     {
-      "pct_change_from_start": -0.030004559655492757,
+      "pct_change_from_start": 0.04603426994134896,
       "t": 6
     },
     {
-      "pct_change_from_start": -0.02902034957358779,
+      "pct_change_from_start": 0.05572521636206962,
       "t": 7
     },
     {
-      "pct_change_from_start": -0.01976503701201837,
+      "pct_change_from_start": 0.06193421810679478,
       "t": 8
     },
     {
-      "pct_change_from_start": -0.015004081173126127,
+      "pct_change_from_start": 0.056667063177883614,
       "t": 9
     },
     {
-      "pct_change_from_start": -0.005943313912578407,
+      "pct_change_from_start": 0.04788680370488563,
       "t": 10
     },
     {
-      "pct_change_from_start": -0.008061470911086666,
+      "pct_change_from_start": 0.04922713292140135,
       "t": 11
     }
   ],
@@ -69,12 +69,12 @@
   "k": 10,
   "matches": [
     {
-      "distance": 0.121243,
+      "distance": 0.096268,
       "forward_returns": {
-        "12h": 0.05155042256909992,
-        "1h": 0.011474029294114008,
-        "24h": 0.036933441607266415,
-        "6h": 0.04836235676260947
+        "12h": 0.0020382344672476016,
+        "1h": -0.01086589822884454,
+        "24h": -0.022589260612876028,
+        "6h": -0.006494236716333979
       },
       "match_series": [
         {
@@ -82,59 +82,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": -0.011198293593357223,
+          "pct_change_from_start": -0.0016884091433848614,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.02363068484802311,
+          "pct_change_from_start": 0.00020203186331091416,
           "t": 2
         },
         {
-          "pct_change_from_start": -0.012112440009141467,
+          "pct_change_from_start": 0.0050507965827752965,
           "t": 3
         },
         {
-          "pct_change_from_start": 0.010451740687133393,
+          "pct_change_from_start": 0.018529208035095834,
           "t": 4
         },
         {
-          "pct_change_from_start": -0.011183057819760811,
+          "pct_change_from_start": 0.010953013160932779,
           "t": 5
         },
         {
-          "pct_change_from_start": -0.013666488915974662,
+          "pct_change_from_start": 0.012944470099284233,
           "t": 6
         },
         {
-          "pct_change_from_start": -0.012599984764226413,
+          "pct_change_from_start": 0.023623297160009216,
           "t": 7
         },
         {
-          "pct_change_from_start": 0.001355983850080067,
+          "pct_change_from_start": 0.02724543985222816,
           "t": 8
         },
         {
-          "pct_change_from_start": 0.003732764531119148,
+          "pct_change_from_start": 0.031314938813207016,
           "t": 9
         },
         {
-          "pct_change_from_start": 0.013940732840709957,
+          "pct_change_from_start": 0.027692796120988294,
           "t": 10
         },
         {
-          "pct_change_from_start": 0.013148472613697004,
+          "pct_change_from_start": 0.026610482567536398,
           "t": 11
         }
       ],
-      "match_start": "2026-02-06T01:00:00Z"
+      "match_start": "2026-02-08T04:00:00Z"
     },
     {
-      "distance": 0.133233,
+      "distance": 0.098509,
       "forward_returns": {
-        "12h": 0.0001282553835648681,
-        "1h": -0.004049979858485542,
-        "24h": -0.01104260788355138,
-        "6h": -0.002678911744038337
+        "12h": -0.013750836895503937,
+        "1h": -0.004858285694666176,
+        "24h": -0.04157868534445763,
+        "6h": -0.010523424490566646
       },
       "match_series": [
         {
@@ -142,59 +142,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": -0.012185882055815167,
+          "pct_change_from_start": 0.003610744165565727,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.0138058557177132,
+          "pct_change_from_start": 0.005178335535006573,
           "t": 2
         },
         {
-          "pct_change_from_start": -0.00916962819980871,
+          "pct_change_from_start": 0.009405548216644632,
           "t": 3
         },
         {
-          "pct_change_from_start": 0.007522594844226349,
+          "pct_change_from_start": 0.019092910612065195,
           "t": 4
         },
         {
-          "pct_change_from_start": -9.019897894813056e-06,
+          "pct_change_from_start": 0.021083223249669825,
           "t": 5
         },
         {
-          "pct_change_from_start": -0.0014359677448451125,
+          "pct_change_from_start": 0.01793042712461479,
           "t": 6
         },
         {
-          "pct_change_from_start": 0.002731225082531985,
+          "pct_change_from_start": 0.019251431087626614,
           "t": 7
         },
         {
-          "pct_change_from_start": 0.004950119964642008,
+          "pct_change_from_start": 0.021206516952884114,
           "t": 8
         },
         {
-          "pct_change_from_start": -0.000988580809265338,
+          "pct_change_from_start": 0.019462791721708506,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.0024299604928472718,
+          "pct_change_from_start": 0.023601937472479184,
           "t": 10
         },
         {
-          "pct_change_from_start": -0.0013475727454765885,
+          "pct_change_from_start": 0.025997357992074033,
           "t": 11
         }
       ],
-      "match_start": "2018-11-15T19:00:00Z"
+      "match_start": "2024-07-06T12:00:00Z"
     },
     {
-      "distance": 0.148748,
+      "distance": 0.111182,
       "forward_returns": {
-        "12h": -0.02327663610212405,
-        "1h": 0.006221997432948934,
-        "24h": -0.020734003715572102,
-        "6h": 0.010339495734164927
+        "12h": 0.0059874162776536455,
+        "1h": 0.003771733982815828,
+        "24h": 0.06165009133346855,
+        "6h": 0.010300385630200859
       },
       "match_series": [
         {
@@ -202,59 +202,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": 0.0033685166886581186,
+          "pct_change_from_start": 0.012803432704119544,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.012145521960072236,
+          "pct_change_from_start": 0.012474695918473167,
           "t": 2
         },
         {
-          "pct_change_from_start": -0.006179673292964316,
+          "pct_change_from_start": 0.011211654584147857,
           "t": 3
         },
         {
-          "pct_change_from_start": 0.0029380353226955425,
+          "pct_change_from_start": 0.021869647213523136,
           "t": 4
         },
         {
-          "pct_change_from_start": 0.0012195083959445352,
+          "pct_change_from_start": 0.025745280896932288,
           "t": 5
         },
         {
-          "pct_change_from_start": -0.01143890945475834,
+          "pct_change_from_start": 0.02131598525875056,
           "t": 6
         },
         {
-          "pct_change_from_start": -0.006554078796781826,
+          "pct_change_from_start": 0.02422271052130731,
           "t": 7
         },
         {
-          "pct_change_from_start": -0.00170181745267739,
+          "pct_change_from_start": 0.027700399674723597,
           "t": 8
         },
         {
-          "pct_change_from_start": 0.004723400145740575,
+          "pct_change_from_start": 0.027198643528210775,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.0001931501918333023,
+          "pct_change_from_start": 0.016315725729709074,
           "t": 10
         },
         {
-          "pct_change_from_start": 0.009037842993816714,
+          "pct_change_from_start": 0.022959669186982,
           "t": 11
         }
       ],
-      "match_start": "2022-01-22T20:00:00Z"
+      "match_start": "2024-05-02T10:00:00Z"
     },
     {
-      "distance": 0.149216,
+      "distance": 0.114757,
       "forward_returns": {
-        "12h": -0.05138801975210561,
-        "1h": 0.002702932304647687,
-        "24h": -0.04389662570190689,
-        "6h": 0.009564958319324246
+        "12h": 0.0007743163861142488,
+        "1h": -0.0016396643020403223,
+        "24h": 0.010038693883997363,
+        "6h": -0.0030051372492245765
       },
       "match_series": [
         {
@@ -262,59 +262,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": -0.005464330890951885,
+          "pct_change_from_start": -0.0010330943773148027,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.003728012601732722,
+          "pct_change_from_start": -0.0007866986060406367,
           "t": 2
         },
         {
-          "pct_change_from_start": 0.015058831953030039,
+          "pct_change_from_start": -0.0004375458539214172,
           "t": 3
         },
         {
-          "pct_change_from_start": 0.023890784982935287,
+          "pct_change_from_start": 0.010852463073781848,
           "t": 4
         },
         {
-          "pct_change_from_start": 0.006422587651256695,
+          "pct_change_from_start": 0.011704351592401796,
           "t": 5
         },
         {
-          "pct_change_from_start": 0.006248359149383154,
+          "pct_change_from_start": 0.010609382043825333,
           "t": 6
         },
         {
-          "pct_change_from_start": 0.0005298455810400782,
+          "pct_change_from_start": 0.011350779185192339,
           "t": 7
         },
         {
-          "pct_change_from_start": -0.00465762906035927,
+          "pct_change_from_start": 0.010996101864210628,
           "t": 8
         },
         {
-          "pct_change_from_start": -0.0013854745936655588,
+          "pct_change_from_start": 0.006378667208811084,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.002712475238072498,
+          "pct_change_from_start": 0.005879246183627895,
           "t": 10
         },
         {
-          "pct_change_from_start": -0.0026504212511037073,
+          "pct_change_from_start": 0.007429440206486282,
           "t": 11
         }
       ],
-      "match_start": "2019-09-25T17:00:00Z"
+      "match_start": "2020-06-28T10:00:00Z"
     },
     {
-      "distance": 0.1501,
+      "distance": 0.117768,
       "forward_returns": {
-        "12h": 0.005547899638851828,
-        "1h": 0.00042767534689214237,
-        "24h": 0.027905816384717674,
-        "6h": -0.0064864094278653806
+        "12h": -0.03255894715026897,
+        "1h": 3.038228553187139e-05,
+        "24h": -0.07730730120268026,
+        "6h": -0.004407977403726893
       },
       "match_series": [
         {
@@ -322,59 +322,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": -0.003513985189377844,
+          "pct_change_from_start": 0.002717555397456106,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.007853403141361293,
+          "pct_change_from_start": 0.007413455031321181,
           "t": 2
         },
         {
-          "pct_change_from_start": -0.003679071741898965,
+          "pct_change_from_start": 0.007795033750368718,
           "t": 3
         },
         {
-          "pct_change_from_start": 0.0036083203622470084,
+          "pct_change_from_start": 0.019064533481406798,
           "t": 4
         },
         {
-          "pct_change_from_start": -0.0068039243431913254,
+          "pct_change_from_start": 0.016967499002238373,
           "t": 5
         },
         {
-          "pct_change_from_start": 0.0030187255318145922,
+          "pct_change_from_start": 0.020353294348331552,
           "t": 6
         },
         {
-          "pct_change_from_start": -0.001532946559124615,
+          "pct_change_from_start": 0.026060490378108092,
           "t": 7
         },
         {
-          "pct_change_from_start": 0.00350219329276924,
+          "pct_change_from_start": 0.024716201912231783,
           "t": 8
         },
         {
-          "pct_change_from_start": -0.004221498985896854,
+          "pct_change_from_start": 0.027599646011556622,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.004999764162067821,
+          "pct_change_from_start": 0.02652431935310351,
           "t": 10
         },
         {
-          "pct_change_from_start": -0.0074053110702325675,
+          "pct_change_from_start": 0.02233094448975348,
           "t": 11
         }
       ],
-      "match_start": "2025-11-21T17:00:00Z"
+      "match_start": "2021-11-25T08:00:00Z"
     },
     {
-      "distance": 0.151314,
+      "distance": 0.119481,
       "forward_returns": {
-        "12h": 0.007822548253510808,
-        "1h": -0.007573155017501443,
-        "24h": -0.01622807558784556,
-        "6h": -0.012867934637874279
+        "12h": 0.011338674164781848,
+        "1h": -0.011518163915661517,
+        "24h": 0.013695674808006597,
+        "6h": -0.007376805197409908
       },
       "match_series": [
         {
@@ -382,59 +382,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": -0.007494898051326526,
+          "pct_change_from_start": 0.01147938345572963,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.011372889434353106,
+          "pct_change_from_start": 0.011923429317325818,
           "t": 2
         },
         {
-          "pct_change_from_start": -0.008987007011204251,
+          "pct_change_from_start": 0.015120592425291512,
           "t": 3
         },
         {
-          "pct_change_from_start": 0.004619629016287874,
+          "pct_change_from_start": 0.01824404951399261,
           "t": 4
         },
         {
-          "pct_change_from_start": -0.020037172181639584,
+          "pct_change_from_start": 0.015894341105205267,
           "t": 5
         },
         {
-          "pct_change_from_start": -0.022788769509702544,
+          "pct_change_from_start": 0.021700335345935295,
           "t": 6
         },
         {
-          "pct_change_from_start": -0.01538966795520813,
+          "pct_change_from_start": 0.026697373120763812,
           "t": 7
         },
         {
-          "pct_change_from_start": -0.015240084081056371,
+          "pct_change_from_start": 0.03410548614631215,
           "t": 8
         },
         {
-          "pct_change_from_start": -0.0093067867106702,
+          "pct_change_from_start": 0.028758344779976852,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.008420080202083513,
+          "pct_change_from_start": 0.02613454211204913,
           "t": 10
         },
         {
-          "pct_change_from_start": -0.013729129908687021,
+          "pct_change_from_start": 0.03027129244327398,
           "t": 11
         }
       ],
-      "match_start": "2021-04-23T19:00:00Z"
+      "match_start": "2026-06-07T00:00:00Z"
     },
     {
-      "distance": 0.152759,
+      "distance": 0.123803,
       "forward_returns": {
-        "12h": 0.01292146956122342,
-        "1h": -0.005313850597929215,
-        "24h": -0.0035651634967101,
-        "6h": -0.009796244749788241
+        "12h": -0.002037105626452096,
+        "1h": -0.0004882319270008706,
+        "24h": 0.041297686790801036,
+        "6h": -0.005875618707700592
       },
       "match_series": [
         {
@@ -442,59 +442,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": 0.0023640855883755307,
+          "pct_change_from_start": 0.002914794316151159,
           "t": 1
         },
         {
-          "pct_change_from_start": 0.004337119425290581,
+          "pct_change_from_start": 0.002255495601783508,
           "t": 2
         },
         {
-          "pct_change_from_start": -0.005554028721794002,
+          "pct_change_from_start": 0.0027759945868106595,
           "t": 3
         },
         {
-          "pct_change_from_start": -0.003795663154037343,
+          "pct_change_from_start": 0.015614969550809432,
           "t": 4
         },
         {
-          "pct_change_from_start": -0.013201414896336972,
+          "pct_change_from_start": 0.015285320193625607,
           "t": 5
         },
         {
-          "pct_change_from_start": -0.01406008797297098,
+          "pct_change_from_start": 0.014018772663393353,
           "t": 6
         },
         {
-          "pct_change_from_start": -0.007360250273120927,
+          "pct_change_from_start": 0.024706351822614048,
           "t": 7
         },
         {
-          "pct_change_from_start": -0.003761480308629994,
+          "pct_change_from_start": 0.028592744244148705,
           "t": 8
         },
         {
-          "pct_change_from_start": -0.01258202173755496,
+          "pct_change_from_start": 0.024151152905251827,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.01219233729991076,
+          "pct_change_from_start": 0.027065947221402986,
           "t": 10
         },
         {
-          "pct_change_from_start": -0.011667288794453112,
+          "pct_change_from_start": 0.03055329042108368,
           "t": 11
         }
       ],
-      "match_start": "2019-11-22T19:00:00Z"
+      "match_start": "2024-05-02T07:00:00Z"
     },
     {
-      "distance": 0.153421,
+      "distance": 0.124076,
       "forward_returns": {
-        "12h": 0.029780853171476496,
-        "1h": 0.0018429039863194774,
-        "24h": 0.012013034321281424,
-        "6h": 0.014517159320600825
+        "12h": -0.006821858077220577,
+        "1h": 0.003966523665517974,
+        "24h": -0.010338279766509584,
+        "6h": -0.008791054223222461
       },
       "match_series": [
         {
@@ -502,59 +502,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": -0.0046154348393836475,
+          "pct_change_from_start": 0.013410676851506098,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.010952598589710094,
+          "pct_change_from_start": 0.005872555494931486,
           "t": 2
         },
         {
-          "pct_change_from_start": -0.00752627970749542,
+          "pct_change_from_start": 0.007854004537231063,
           "t": 3
         },
         {
-          "pct_change_from_start": -0.003809251762862398,
+          "pct_change_from_start": 0.018479166068403163,
           "t": 4
         },
         {
-          "pct_change_from_start": -0.007554191694959522,
+          "pct_change_from_start": 0.02208310599316543,
           "t": 5
         },
         {
-          "pct_change_from_start": -0.007719868111778494,
+          "pct_change_from_start": 0.026132154036125455,
           "t": 6
         },
         {
-          "pct_change_from_start": -0.007834943849569065,
+          "pct_change_from_start": 0.022528214111363187,
           "t": 7
         },
         {
-          "pct_change_from_start": -0.007998171846435143,
+          "pct_change_from_start": 0.02145133963185253,
           "t": 8
         },
         {
-          "pct_change_from_start": -0.011226821624445105,
+          "pct_change_from_start": 0.010352353329695863,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.010230967615565412,
+          "pct_change_from_start": 0.015521350831347203,
           "t": 10
         },
         {
-          "pct_change_from_start": -0.010838175763906999,
+          "pct_change_from_start": 0.020805214944146,
           "t": 11
         }
       ],
-      "match_start": "2026-06-06T08:00:00Z"
+      "match_start": "2026-02-08T07:00:00Z"
     },
     {
-      "distance": 0.157815,
+      "distance": 0.125013,
       "forward_returns": {
-        "12h": 0.007466021582231752,
-        "1h": 0.0026978129771184634,
-        "24h": -0.001426381375880581,
-        "6h": 0.0017270301923513198
+        "12h": 0.01693853427895986,
+        "1h": 0.0013829787234043156,
+        "24h": 0.017482269503546144,
+        "6h": 0.006796690307328657
       },
       "match_series": [
         {
@@ -562,59 +562,59 @@
           "t": 0
         },
         {
-          "pct_change_from_start": 0.0013331553255109263,
+          "pct_change_from_start": 0.009411905045926261,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.0018421634367401518,
+          "pct_change_from_start": 0.016390313730168193,
           "t": 2
         },
         {
-          "pct_change_from_start": 0.0003421937542638087,
+          "pct_change_from_start": 0.017440057258737873,
           "t": 3
         },
         {
-          "pct_change_from_start": 0.0035686308524716104,
+          "pct_change_from_start": 0.027722772277227747,
           "t": 4
         },
         {
-          "pct_change_from_start": -0.0012238490964970872,
+          "pct_change_from_start": 0.020660861266849517,
           "t": 5
         },
         {
-          "pct_change_from_start": 0.0008522894896620947,
+          "pct_change_from_start": 0.0144697602290349,
           "t": 6
         },
         {
-          "pct_change_from_start": 0.0021963210568660685,
+          "pct_change_from_start": 0.010533221996898545,
           "t": 7
         },
         {
-          "pct_change_from_start": 0.0004351856207382987,
+          "pct_change_from_start": 0.017344626028867882,
           "t": 8
         },
         {
-          "pct_change_from_start": -0.0044831868258260466,
+          "pct_change_from_start": 0.01841822736490517,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.003443690026024182,
+          "pct_change_from_start": 0.012537277824167914,
           "t": 10
         },
         {
-          "pct_change_from_start": -0.0006407465887348085,
+          "pct_change_from_start": 0.009185255874985199,
           "t": 11
         }
       ],
-      "match_start": "2026-05-28T17:00:00Z"
+      "match_start": "2025-03-01T00:00:00Z"
     },
     {
-      "distance": 0.159013,
+      "distance": 0.128028,
       "forward_returns": {
-        "12h": 0.007726781023025708,
-        "1h": -0.002240766496677482,
-        "24h": 0.007958584453716666,
-        "6h": 0.0005408746716117907
+        "12h": 0.01578727260054369,
+        "1h": 0.0032178620385214796,
+        "24h": 0.00966520294602824,
+        "6h": 0.00497200343858184
       },
       "match_series": [
         {
@@ -622,82 +622,82 @@
           "t": 0
         },
         {
-          "pct_change_from_start": -0.0024511681348142744,
+          "pct_change_from_start": 0.00782416957109322,
           "t": 1
         },
         {
-          "pct_change_from_start": -0.0015319800842589215,
+          "pct_change_from_start": 0.0038528107736444106,
           "t": 2
         },
         {
-          "pct_change_from_start": -0.0021830716200689215,
+          "pct_change_from_start": 0.006603124925907533,
           "t": 3
         },
         {
-          "pct_change_from_start": -0.0016468785905783268,
+          "pct_change_from_start": 0.01754510752305749,
           "t": 4
         },
         {
-          "pct_change_from_start": -0.0022596706242818954,
+          "pct_change_from_start": 0.018778006970623817,
           "t": 5
         },
         {
-          "pct_change_from_start": -0.00065109153581,
+          "pct_change_from_start": 0.02248856011570277,
           "t": 6
         },
         {
-          "pct_change_from_start": -0.003791650708540817,
+          "pct_change_from_start": 0.025736775967944547,
           "t": 7
         },
         {
-          "pct_change_from_start": -0.00428954423592498,
+          "pct_change_from_start": 0.023105009839486046,
           "t": 8
         },
         {
-          "pct_change_from_start": -0.005783224818077359,
+          "pct_change_from_start": 0.01737914028973142,
           "t": 9
         },
         {
-          "pct_change_from_start": -0.004749138261202601,
+          "pct_change_from_start": 0.016371482087393696,
           "t": 10
         },
         {
-          "pct_change_from_start": -0.008655687476062823,
+          "pct_change_from_start": 0.02048509851340774,
           "t": 11
         }
       ],
-      "match_start": "2023-08-18T18:00:00Z"
+      "match_start": "2025-11-22T21:00:00Z"
     }
   ],
   "source_interval_hours": 1,
   "summary": {
     "horizon_12h": {
-      "mean": 0.004827959532875514,
-      "median": 0.00759640130262873,
-      "n_positive": 8,
-      "p10": -0.026087774467122203,
-      "p90": 0.03195781011123883
+      "mean": -0.0002304299574144686,
+      "median": 0.0014062754266809252,
+      "n_positive": 6,
+      "p10": -0.01563164792098044,
+      "p90": 0.015902398768385305
     },
     "horizon_1h": {
-      "mean": 0.000618959937144703,
-      "median": 0.0011352896666058099,
-      "n_positive": 6,
-      "p10": -0.005539781039886438,
-      "p90": 0.00674720061906544
+      "mean": -0.0017000763372421956,
+      "median": -0.0002289248207344996,
+      "n_positive": 5,
+      "p10": -0.010931124797526236,
+      "p90": 0.0037912129510860424
     },
     "horizon_24h": {
-      "mean": -0.0012081980994484431,
-      "median": -0.0024957724362953404,
-      "n_positive": 4,
-      "p10": -0.02305026591420558,
-      "p90": 0.028808578906972544
+      "mean": 0.00020160923393244267,
+      "median": 0.009851948415012801,
+      "n_positive": 6,
+      "p10": -0.045151546930279896,
+      "p90": 0.04333292724506778
     },
     "horizon_6h": {
-      "mean": 0.005322237444109634,
-      "median": 0.0011339524319815553,
-      "n_positive": 6,
-      "p10": -0.010103413738596845,
-      "p90": 0.017901679064801678
+      "mean": -0.0024405174612073697,
+      "median": -0.005141798055713742,
+      "n_positive": 3,
+      "p10": -0.008964291249956879,
+      "p90": 0.007147059839615876
     }
   },
   "window_hours": 12,
